@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <article class="card">
+      <!-- Cover -->
+      <header class="cover">
+        <img src="https://placehold.co/600x400?text=600+x+400" alt="Cover image" />
+        <!-- صورة دائرية -->
+        <img class="avatar" src="https://placehold.co/200x200.png" alt="Profile photo" />
+      </header>
+
+      <!-- Name + Role -->
+      <section class="intro">
+        <h1 class="name">
+          <span class="person">👤</span>
+          John Doe
+        </h1>
+        <p class="role">Web Developer</p>
+      </section>
+
+      <!-- About -->
+      <section class="block">
+        <h2>About Me</h2>
+        <p class="dropcap">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae
+          sapien nec nulla ullamcorper tincidunt. Integer at magna id urna
+          fermentum malesuada nec vel risus.
+        </p>
+      </section>
+
+      <!-- Skills -->
+      <section class="block">
+        <h2>Skills</h2>
+        <ul class="chips" aria-label="Skill tags">
+          <li class="chip chip--html">HTML</li>
+          <li class="chip chip--css">CSS</li>
+          <li class="chip chip--js">JavaScript</li>
+          <li class="chip chip--wp">WordPress</li>
+        </ul>
+      </section>
+
+      <!-- Gallery -->
+      <section class="block">
+        <h2>Gallery</h2>
+        <div class="gallery">
+          <figure class="gallery__item">
+            <img src="https://placehold.co/100x100?text=100+x+100" alt="Thumbnail 1" />
+            <figcaption class="dropcap">
+              Short description for picture 1.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery__item">
+            <img src="https://placehold.co/100x100?text=100+x+100" alt="Thumbnail 2" />
+            <figcaption class="dropcap">
+              Short description for picture 2.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="block">
+        <h2>Contact</h2>
+        <p class="contact-link">
+          <a href="#" aria-label="My Website">
+            <span class="first-letter">M</span>y <span class="site">Website</span>
+          </a>
+        </p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
